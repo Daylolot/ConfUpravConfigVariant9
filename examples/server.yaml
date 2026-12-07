@@ -1,0 +1,9 @@
+"http":
+  "port": 8080
+  "workers": 4
+  "memory": 2048
+  "timeout": 30
+"database":
+  "port": 5432
+  "connections": 16
+  "replicas": 3

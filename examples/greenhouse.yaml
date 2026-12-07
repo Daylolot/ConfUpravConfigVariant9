@@ -1,0 +1,10 @@
+"lighting":
+  "hours": 16
+  "power": 240
+"watering":
+  "cycles": 4.0
+  "liters": 2.5
+  "reserve": 10
+"sensor":
+  "interval": 15
+  "attempts": 3

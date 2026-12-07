@@ -1,0 +1,63 @@
+test_help (test_translator.CLITests.test_help)
+Справка доступна через стандартный ключ. ... ok
+test_invalid_encoding (test_translator.CLITests.test_invalid_encoding)
+Некорректная кодировка диагностируется. ... ok
+test_missing_input (test_translator.CLITests.test_missing_input)
+Отсутствующий входной файл обрабатывается без traceback. ... ok
+test_missing_output_directory (test_translator.CLITests.test_missing_output_directory)
+Ошибка записи возвращает ненулевой код. ... ok
+test_required_flags (test_translator.CLITests.test_required_flags)
+Пути задаются обязательными ключами. ... ok
+test_same_file (test_translator.CLITests.test_same_file)
+CLI защищает исходный текст от перезаписи собой. ... ok
+test_success_with_bom (test_translator.CLITests.test_success_with_bom)
+CLI читает UTF-8 BOM и создает ожидаемый файл. ... ok
+test_syntax_error_preserves_output (test_translator.CLITests.test_syntax_error_preserves_output)
+Синтаксическая ошибка не затирает существующий результат. ... ok
+test_comments (test_translator.LanguageTests.test_comments)
+Оба комментария работают между значимыми лексемами. ... ok
+test_constant_dependencies (test_translator.LanguageTests.test_constant_dependencies)
+Значения констант вычисляются в порядке объявления. ... ok
+test_dictionary_constants (test_translator.LanguageTests.test_dictionary_constants)
+Константа может содержать вложенный словарь и выражения. ... ok
+test_error_coordinates (test_translator.LanguageTests.test_error_coordinates)
+Координаты учитывают многострочный комментарий. ... ok
+test_examples (test_translator.LanguageTests.test_examples)
+Оба примера дают заранее рассчитанный результат. ... ok
+test_excessive_depth (test_translator.LanguageTests.test_excessive_depth)
+Чрезмерная вложенность дает управляемую ошибку. ... ok
+test_invalid_language (test_translator.LanguageTests.test_invalid_language)
+Неверные числа, имена, разделители, выражения и объявления. ... ok
+test_line_comment_hides_multiline_opener (test_translator.LanguageTests.test_line_comment_hides_multiline_opener)
+Маркеры внутри однострочного комментария игнорируются. ... ok
+test_multiline_comment_hides_syntax (test_translator.LanguageTests.test_multiline_comment_hides_syntax)
+Внутри комментария синтаксис языка не разбирается. ... ok
+test_names_case_and_reserved_key (test_translator.LanguageTests.test_names_case_and_reserved_key)
+Имена регистрозависимы, table разрешено как ключ словаря. ... ok
+test_nested_operations (test_translator.LanguageTests.test_nested_operations)
+Вложенность охватывает все операции. ... ok
+test_nonfinite_result (test_translator.LanguageTests.test_nonfinite_result)
+Переполнение вещественного результата выявляется. ... ok
+test_operations (test_translator.LanguageTests.test_operations)
+Пять операций с точным порядком аргументов. ... ok
+test_positive_integers (test_translator.LanguageTests.test_positive_integers)
+Литералы соответствуют регулярному выражению задания. ... ok
+test_pow_constant (test_translator.LanguageTests.test_pow_constant)
+Имя pow различается с операцией по контексту. ... ok
+test_tables (test_translator.LanguageTests.test_tables)
+Пустые, непустые и вложенные словари. ... ok
+test_unterminated_comment_coordinates (test_translator.LanguageTests.test_unterminated_comment_coordinates)
+Ошибка указывает начало незакрытого комментария. ... ok
+test_yaml (test_translator.LanguageTests.test_yaml)
+YAML сохраняет структуру и экранирует специальные ключи. ... ok
+test_yaml_scientific_notation (test_translator.LanguageTests.test_yaml_scientific_notation)
+В экспоненциальной записи сохраняется вещественный тип YAML. ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.295s
+
+OK
+
+Independent PyYAML 6.0.3 validation: OK
+Both examples and numeric/YAML-key edge cases checked.
+All Python source lines are at most 80 characters.
